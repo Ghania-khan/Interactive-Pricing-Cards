@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 460" width="640" height="460" fill="none" role="img" aria-label="Analytics dashboard illustration">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#121c52"/><stop offset="1" stop-color="#090e2e"/></linearGradient>
+    <linearGradient id="line" x1="0" x2="1" y1="0" y2="0"><stop stop-color="#2f7bff"/><stop offset=".55" stop-color="#7c6cf6"/><stop offset="1" stop-color="#e052f2"/></linearGradient>
+    <linearGradient id="area" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#6366f1" stop-opacity=".5"/><stop offset="1" stop-color="#6366f1" stop-opacity="0"/></linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#60a5fa"/><stop offset="1" stop-color="#6366f1"/></linearGradient>
+    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#22d3ee"/><stop offset="1" stop-color="#a855f7"/></linearGradient>
+  </defs>
+  <rect x="1" y="1" width="638" height="458" rx="28" fill="url(#bg)" stroke="#4a5bb8" stroke-opacity=".45"/>
+  <!-- window chrome -->
+  <circle cx="34" cy="34" r="6" fill="#ff5f57"/><circle cx="54" cy="34" r="6" fill="#febc2e"/><circle cx="74" cy="34" r="6" fill="#28c840"/>
+  <rect x="120" y="24" width="240" height="20" rx="10" fill="#fff" fill-opacity=".07"/>
+  <!-- sidebar -->
+  <rect x="24" y="66" width="72" height="370" rx="16" fill="#fff" fill-opacity=".04"/>
+  <rect x="38" y="84" width="44" height="44" rx="14" fill="url(#ring)" fill-opacity=".9"/>
+  <rect x="38" y="146" width="44" height="10" rx="5" fill="#fff" fill-opacity=".18"/>
+  <rect x="38" y="170" width="44" height="10" rx="5" fill="#fff" fill-opacity=".12"/>
+  <rect x="38" y="194" width="44" height="10" rx="5" fill="#fff" fill-opacity=".12"/>
+  <rect x="38" y="218" width="44" height="10" rx="5" fill="#fff" fill-opacity=".12"/>
+  <!-- KPI cards -->
+  <g font-family="Inter, Segoe UI, Arial, sans-serif">
+    <rect x="114" y="66" width="156" height="86" rx="16" fill="#fff" fill-opacity=".06" stroke="#fff" stroke-opacity=".08"/>
+    <text x="130" y="92" fill="#9fb0ee" font-size="12">Monthly revenue</text>
+    <text x="130" y="125" fill="#fff" font-size="24" font-weight="700">$48.2k</text>
+    <text x="228" y="125" fill="#34d399" font-size="12" font-weight="600">+18%</text>
+    <rect x="282" y="66" width="156" height="86" rx="16" fill="#fff" fill-opacity=".06" stroke="#fff" stroke-opacity=".08"/>
+    <text x="298" y="92" fill="#9fb0ee" font-size="12">Active teams</text>
+    <text x="298" y="125" fill="#fff" font-size="26" font-weight="700">2,481</text>
+    <text x="378" y="125" fill="#34d399" font-size="12" font-weight="600">+9%</text>
+    <rect x="450" y="66" width="166" height="86" rx="16" fill="#fff" fill-opacity=".06" stroke="#fff" stroke-opacity=".08"/>
+    <text x="466" y="92" fill="#9fb0ee" font-size="12">Uptime</text>
+    <text x="466" y="125" fill="#fff" font-size="26" font-weight="700">99.99%</text>
+  </g>
+  <!-- main chart -->
+  <rect x="114" y="168" width="324" height="268" rx="18" fill="#fff" fill-opacity=".05" stroke="#fff" stroke-opacity=".08"/>
+  <g stroke="#fff" stroke-opacity=".07"><path d="M134 220h284M134 270h284M134 320h284M134 370h284"/></g>
+  <path d="M134 380 C170 360 190 330 222 336 S280 292 312 270 S372 244 418 200 V400 H134 Z" fill="url(#area)"/>
+  <path d="M134 380 C170 360 190 330 222 336 S280 292 312 270 S372 244 418 200" stroke="url(#line)" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="312" cy="270" r="7" fill="#fff"/><circle cx="312" cy="270" r="14" fill="#6366f1" fill-opacity=".3"/>
+  <rect x="134" y="186" width="90" height="10" rx="5" fill="#fff" fill-opacity=".2"/>
+  <!-- bar card -->
+  <rect x="450" y="168" width="166" height="132" rx="18" fill="#fff" fill-opacity=".05" stroke="#fff" stroke-opacity=".08"/>
+  <g fill="url(#bar)">
+    <rect x="468" y="238" width="16" height="44" rx="5"/><rect x="494" y="214" width="16" height="68" rx="5"/>
+    <rect x="520" y="228" width="16" height="54" rx="5"/><rect x="546" y="196" width="16" height="86" rx="5"/>
+    <rect x="572" y="220" width="16" height="62" rx="5"/>
+  </g>
+  <rect x="468" y="184" width="70" height="8" rx="4" fill="#fff" fill-opacity=".2"/>
+  <!-- ring card -->
+  <rect x="450" y="316" width="166" height="120" rx="18" fill="#fff" fill-opacity=".05" stroke="#fff" stroke-opacity=".08"/>
+  <circle cx="508" cy="376" r="30" stroke="#fff" stroke-opacity=".1" stroke-width="10"/>
+  <circle cx="508" cy="376" r="30" stroke="url(#ring)" stroke-width="10" stroke-linecap="round" stroke-dasharray="140 190" transform="rotate(-90 508 376)"/>
+  <rect x="556" y="352" width="46" height="8" rx="4" fill="#fff" fill-opacity=".22"/>
+  <rect x="556" y="372" width="34" height="8" rx="4" fill="#fff" fill-opacity=".14"/>
+  <rect x="556" y="392" width="40" height="8" rx="4" fill="#fff" fill-opacity=".14"/>
+</svg>
